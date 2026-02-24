@@ -1,0 +1,144 @@
+.features {
+  width: 100%;
+  height: 85vh;
+  margin-bottom: 60px;
+}
+
+.features-cols {
+  width: 85%;
+  height: 60vh;
+  margin-left: 150px;
+  margin-top: 115px;
+  margin-bottom: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.feature-left img {
+  width: 890px;
+  height: 500px;
+}
+
+.feature-right {
+  padding: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.feature-right-col {
+  display: flex;
+  gap: 28px;
+  padding: 25px;
+  margin-bottom: 10px;
+}
+
+.feature-right-mini p {
+  color: grey;
+}
+
+.feature-right-mini h3 {
+  font-weight: 600;
+  font-size: 23px;
+}
+
+.best {
+  background-color: #fff3f3;
+  width: 100%;
+  height: 95vh;
+  padding: 70px;
+}
+.best-deal {
+  margin-top: -20px;
+  display: flex;
+  justify-content: space-between;
+}
+.best-div-first p {
+  color: #f4511e;
+
+  border-left: solid #f4511e;
+  padding: 3px;
+  font-size: 15px;
+
+  font-weight: 600;
+}
+.best-div-first h4 {
+  font-size: 30px;
+}
+.best-deal-second {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.best-deal-second .btn {
+  padding: 12px 25px;
+  margin: 10px;
+  background-color: #f4511e;
+  color: white;
+  border: none;
+  font-size: 18px;
+  border-radius: 5px;
+}
+.best-deal-second .btn1 {
+  padding: 12px 25px;
+  margin: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.best-deals-three {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 60px;
+  margin-top: 50px;
+}
+.best-deal-box1 {
+  display: flex;
+  height: 320px;
+  padding: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  flex-direction: column;
+  border-radius: 10px;
+}
+
+.b-d-b {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  height: 80px;
+  padding: 15px 18px;
+
+  font-size: 15px;
+  color: grey;
+}
+.b-d-b h5 {
+  color: black;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.best-deal-box2 img {
+  width: 500px;
+}
+
+.best-deal-box3 {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  flex: 1;
+}
+.best-deal-box3 h4 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.best-deal-box3 p {
+  max-width: 420px; /* adjust: 380–450px as you like */
+  line-height: 1.7;
+  color: grey;
+}
